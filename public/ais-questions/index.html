@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#f6f9f7">
+<meta name="description" content="NUS-ISS MTech AIS 面试练习题，60 道中英双语问题，按 8 个主题整理。非官方资料。">
+<title>NUS AIS 面试题库 · 60 道中英双语练习题</title>
+<style>
+:root{--ink:#153839;--green:#006959;--pale:#e2f4ec;--muted:#506869;--line:#dbe6e1}
+*{box-sizing:border-box}body{margin:0;background:#f6f9f7;color:var(--ink);font:1rem/1.6 system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}main{max-width:960px;padding:0 26px 36px;margin:auto}button,input{font:inherit;color:inherit}button,summary{cursor:pointer}button{border:0;background:none;padding:0}button:focus-visible,summary:focus-visible{outline:3px solid #e89432;outline-offset:2px}button:hover{color:var(--green)}svg{flex:none}p,h1,h2,ul{margin:0;padding:0}[hidden]{display:none!important}
+header,.brand,.tools,.search,.modes,summary,.mark,.row,.minor{display:flex;align-items:center}header,.row,.minor{justify-content:space-between}header{height:74px}.brand{font-weight:750;letter-spacing:-.3px;gap:10px;font-size:1.03rem}.brand svg{width:32px;height:32px}.quiet,footer{font-size:.84rem;color:var(--muted)}.hero{position:relative;background:#dbf4e9;border-radius:22px;overflow:hidden;padding:34px 38px;isolation:isolate}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(105deg,#dff6ea 10%,#c3ebe3);z-index:-2}.hero>svg{position:absolute;right:1%;height:100%;width:45%;bottom:0;z-index:-1}.line{font-size:.81rem;font-weight:750;letter-spacing:.12em;color:var(--green)}h1{font-size:clamp(2.1rem,5vw,3rem);letter-spacing:-.045em;line-height:1.2;margin:10px 0 15px}.tag{font-size:1rem;color:#255752}.tag b{font-family:Arial,sans-serif}.tag span{margin:0 9px;color:#498376}
+.tools{gap:14px;background:#f6f9f7;padding:20px 0 14px;position:sticky;top:0;z-index:2}.search{flex:1;height:49px;background:white;border:1px solid #ceded9;border-radius:13px;gap:11px;padding:0 15px;min-width:0}.search svg{color:#617a75}.search:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #0a866112}.search input{border:0;outline:0;min-width:0;background:white;width:100%;padding:0}.search input::placeholder{color:#647977}.modes{gap:2px;padding:4px;background:#e6eeea;border-radius:12px}.modes button{border-radius:9px;min-height:40px;white-space:nowrap;font-weight:550;font-size:.91rem;color:#486560;padding:5px 16px}.modes button[aria-pressed=true]{color:var(--green);background:white;box-shadow:0 1px 5px #19392d16}
+.row{padding:4px 2px 12px;gap:8px}.row h2{font-size:1.08rem}.row button,.minor button,#empty button{font-size:.9rem;color:var(--green);font-weight:600;padding:6px 0}.minor{gap:12px;margin:12px 2px 0;flex-wrap:wrap}.minor button{font-size:.86rem}.minor [aria-pressed=true]{box-shadow:inset 0 -2px var(--green)}
+details{border:1px solid var(--line);border-radius:15px;background:white;margin:0 0 10px;scroll-margin-top:94px}
+summary{gap:13px;list-style:none;padding:14px 19px;font-weight:650;font-size:1.04rem;border-radius:15px}summary::-webkit-details-marker{display:none}summary:hover{background:#f4fbf7}summary .total{font-size:.87rem;white-space:nowrap;margin-left:auto;color:#55706c;font-weight:500}.mark{border-radius:11px;width:38px;height:38px;flex:none;background:var(--p);color:var(--c);justify-content:center}.ico{height:21px;width:21px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.chev{height:18px;width:18px;color:#47615e}details[open] .chev{transform:rotate(180deg)}details[open]{border-color:#abcfc1}details[open] summary{color:#075c50}
+ul{list-style:none;margin:0 22px}li{display:grid;grid-template-columns:38px minmax(0,1fr);align-items:start;gap:12px;padding:18px 0;border-top:1px solid #e5edea}.no{font:700 .9rem/1.8 ui-monospace,monospace;color:var(--green);text-align:center;background:#ebf7f1;border-radius:7px}.cn{font-weight:600;line-height:1.6;overflow-wrap:anywhere}.en{color:var(--muted);font:1rem/1.52 Arial,sans-serif;margin-top:4px;overflow-wrap:anywhere}body[data-view=en] .cn,body[data-view=cn] .en{display:none}body[data-view=en] .en{color:var(--ink);margin:0;font-size:1.09rem}.badge{display:inline-block;font-size:.76rem;color:#845319;background:#fff1d8;font-weight:500;border-radius:5px;padding:1px 6px;margin-left:6px;white-space:nowrap;vertical-align:1px}#empty{text-align:center;padding:44px 0;color:var(--muted)}footer{text-align:center;border-top:1px solid var(--line);margin-top:22px;padding:17px 0 0}#top{position:fixed;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));background:var(--green);color:white;border-radius:25px;box-shadow:0 3px 14px #173a3426;padding:10px 16px;font-size:.89rem;font-weight:600}
+@media(max-width:680px){main{padding:0 15px 68px}header{height:59px}.brand{font-size:.95rem;gap:8px}.brand svg{width:28px;height:28px}.hero{padding:23px 18px;border-radius:18px}.hero>svg{width:40%;right:-3%;height:90%}.line{letter-spacing:.06em;font-size:.75rem}h1{font-size:clamp(1.45rem,6.5vw,2rem);margin:8px 0 12px}.tag{font-size:.86rem}.tag span{margin:0 5px}.tools{flex-direction:column;padding:13px 0 9px;gap:9px}.search{flex:auto;width:100%;height:45px}.modes{width:100%;padding:3px}.modes button{flex:1;min-height:35px;font-size:.88rem}.row{padding:1px 1px 8px}summary{font-size:1rem;gap:9px;padding:13px 12px}.mark{width:32px;height:32px;border-radius:9px}.mark .ico{width:19px}.total{font-size:.82rem!important}ul{margin:0 13px}li{grid-template-columns:28px minmax(0,1fr);gap:9px;padding:15px 0}.no{font-size:.8rem}.en{margin-top:6px}details{scroll-margin-top:119px}.minor{gap:4px}.minor button{font-size:.82rem}footer{font-size:.8rem}}
+@media(max-width:370px){main{padding-inline:11px}summary{gap:6px;padding-inline:9px;font-size:.94rem}.hero>svg{width:35%;right:-4%}.hero{padding-inline:14px}.brand{font-size:.87rem}}
+@media print{.tools,.row button,.minor,#top,header,.hero svg,.chev{display:none!important}li{break-inside:avoid}body{background:white}.hero{padding:0}}
+</style><noscript><style>.tools,.row button,.minor,#top{display:none!important}</style></noscript></head><body data-view="both"><main>
+<header><div class="brand"><svg viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#066959"/><path d="M7 9q5-1 10 3 5-4 10-3v15q-5-1-10 2-5-3-10-2Z" fill="#dbf5e6"/><path stroke="#167562" stroke-width="1.6" d="M17 12v14"/></svg>Interview Notes</div><span class="quiet">非官方整理</span></header>
+<div class="hero"><div class="line">NUS–ISS　/　MTECH</div><h1>NUS AIS 面试题库</h1><div class="tag"><b>60</b> 道题<span>·</span><b>8</b> 个主题<span>·</span>中英双语</div>
+<svg viewBox="0 0 380 198" aria-hidden="true" fill="none" stroke="#164e4d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="210" cy="114" r="96" fill="#ecf9ed" stroke="none"/><ellipse cx="204" cy="177" rx="136" ry="9" fill="#afdccc" stroke="none"/>
+<path d="M18 98c44-40 97 2 68 13C48 124 43 52 132 45" stroke="#4e9586" stroke-dasharray="4 8" stroke-width="2"/>
+<path fill="#fffdf2" d="M114 39l75-23-46 46-4-15z"/><path d="M139 47l50-31-38 35-8 11" fill="#ffcb66"/>
+<g transform="rotate(4 230 140)"><path d="M127 142h168q12 0 12 15t-12 15H127q-9-13 0-30Z" fill="#51b5a5"/><path fill="#fffdf5" d="M128 148h164q8 8 0 18H128q-6-9 0-18Z"/><path stroke-width="1.5" stroke="#a9bfae" d="M159 155h108m-83 6h98"/></g>
+<path d="M94 116h178q-5 14 0 27H94q-9-15 0-27Z" fill="#ffc565"/><path fill="#fffcf0" d="M270 121H108q-6 10 0 17h162q-2-9 0-17Z"/><path d="M137 123v28l9-7 9 7v-28" fill="#fa8969"/>
+<g transform="rotate(-9 218 89)"><rect x="141" y="66" width="150" height="52" rx="8" fill="#287f74"/><rect x="135" y="61" width="150" height="52" rx="8" fill="#fffcf0"/><path d="M157 80h57m-57 13h42" stroke="#6eaba0" stroke-width="5"/><circle cx="255" cy="87" r="14" fill="#fcd06f"/><path d="M249 87l5 5 8-10"/></g>
+<path fill="#ffcb66" d="M308 32q1 15 16 16-15 1-16 16-1-15-16-16 15-1 16-16Z"/><path d="M103 68v15m-7-8h14m215 21v16m-8-8h16" stroke="#227560"/><path d="M224 22l-4 14m19-9-9 12m20 0-10 6" stroke="#eb9253" stroke-width="4"/></svg></div>
+<div class="tools"><label class="search"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" id="find" placeholder="搜题号或关键词，如 04、职业规划、AI" aria-label="搜索中英文问题或题号"></label><div class="modes" role="group" aria-label="显示语言"><button data-lang="both" aria-pressed="true">中英对照</button><button data-lang="cn" aria-pressed="false">中文</button><button data-lang="en" aria-pressed="false">English</button></div></div>
+<div class="row"><h2 id="count" aria-live="polite">全部问题</h2><button id="expand">全部展开</button></div>
+<div id="topics"><details data-title="自我介绍与申请动机"><summary><span class="mark" style="--p:#e0f4eb;--c:#096756"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M2 9 12 4l10 5-10 5z M6 11v6q6 4 12 0v-6M22 9v7"/></svg></span>自我介绍与申请动机<span class="total">10 题</span><svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><ul>
+<li data-id="53"><span class="no">53</span><div><p class="cn">请简单介绍一下自己。<span class="badge">补充</span></p><p lang="en" class="en">Could you briefly introduce yourself?</p></div></li>
+<li data-id="1"><span class="no">01</span><div><p class="cn">为什么选择 NUS-ISS 的 AIS 项目？希望学到什么？</p><p lang="en" class="en">Why did you choose the MTech in Artificial Intelligence Systems at NUS-ISS? What do you hope to learn?</p></div></li>
+<li data-id="4"><span class="no">04</span><div><p class="cn">读 MTech 最大的挑战是什么？准备怎么克服？</p><p lang="en" class="en">What do you expect to be the biggest challenge in MTech AIS, and how will you handle it?</p></div></li>
+<li data-id="10"><span class="no">10</span><div><p class="cn">你还申请了哪些项目？你认为 NUS-ISS 有什么优势？</p><p lang="en" class="en">Have you applied elsewhere? What makes NUS-ISS different for you?</p></div></li>
+<li data-id="11"><span class="no">11</span><div><p class="cn">你最想选择哪门 AIS 课程？想进一步研究什么？</p><p lang="en" class="en">Which AIS module would you choose, and what would you like to investigate?</p></div></li>
+<li data-id="12"><span class="no">12</span><div><p class="cn">为什么选择现在读硕士？</p><p lang="en" class="en">Why pursue a master&#x27;s degree at this point in your career?</p></div></li>
+<li data-id="14"><span class="no">14</span><div><p class="cn">你有哪些与其他申请者不同的特质？</p><p lang="en" class="en">What distinguishes you from other applicants?</p></div></li>
+<li data-id="15"><span class="no">15</span><div><p class="cn">本科成绩能反映你的能力吗？</p><p lang="en" class="en">How well do your undergraduate grades reflect your ability?</p></div></li>
+<li data-id="16"><span class="no">16</span><div><p class="cn">本科哪门课最相关？拿了多少分？</p><p lang="en" class="en">Which undergraduate course is most relevant to AIS, and what grade did you receive?</p></div></li>
+<li data-id="17"><span class="no">17</span><div><p class="cn">如果让你出一道面试题，你会问什么？为什么？</p><p lang="en" class="en">If you could set one interview question for future applicants, what would you ask and why?</p></div></li>
+</ul></details>
+<details data-title="职业规划与面试反问"><summary><span class="mark" style="--p:#fff1d8;--c:#955621"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M4 7h16q2 0 2 2v10q0 2-2 2H4q-2 0-2-2V9q0-2 2-2Zm5 0V4h6v3M2 12q10 4 20 0m-10 1v3"/></svg></span>职业规划与面试反问<span class="total">4 题</span><svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><ul>
+<li data-id="2"><span class="no">02</span><div><p class="cn">毕业后有什么短期和长期职业规划？</p><p lang="en" class="en">What are your short-term and long-term career plans after graduation?</p></div></li>
+<li data-id="13"><span class="no">13</span><div><p class="cn">如果首选的职业计划没有实现，你有什么备选方案？</p><p lang="en" class="en">What is your career plan B?</p></div></li>
+<li data-id="55"><span class="no">55</span><div><p class="cn">你会选择哪个 AI 细分领域？为什么？</p><p lang="en" class="en">Which area of AI would you specialise in, and why?</p></div></li>
+<li data-id="60"><span class="no">60</span><div><p class="cn">你有什么问题想问面试官吗？<span class="badge">补充</span></p><p lang="en" class="en">Do you have any questions for us?</p></div></li>
+</ul></details>
+<details data-title="科研、比赛与实习项目"><summary><span class="mark" style="--p:#e7efff;--c:#355c98"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M9 3h6M10 3v7L4 19q-1 2 2 2h12q3 0 2-2l-6-9V3M7 15h10"/></svg></span>科研、比赛与实习项目<span class="total">5 题</span><svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><ul>
+<li data-id="3"><span class="no">03</span><div><p class="cn">介绍一个项目，它如何帮助你读 AIS？</p><p lang="en" class="en">Describe a project you worked on. How will it help you succeed in MTech AIS?</p></div></li>
+<li data-id="18"><span class="no">18</span><div><p class="cn">在学校、实习或工作中遇到过什么技术困难？如何解决？AIS 能提供什么帮助？</p><p lang="en" class="en">Describe a technical challenge. Where did it arise, how did you solve it, and how could AIS help?</p></div></li>
+<li data-id="25"><span class="no">25</span><div><p class="cn">请介绍一个近期项目。它源于学校还是工作？你有什么收获？</p><p lang="en" class="en">Tell us about a recent project. Was it academic or professional, and how was it useful?</p></div></li>
+<li data-id="34"><span class="no">34</span><div><p class="cn">给自己的科研能力打分，依据是什么？</p><p lang="en" class="en">How would you rate your research ability?</p></div></li>
+<li data-id="58"><span class="no">58</span><div><p class="cn">请介绍你在一次比赛中研究的问题。你做了哪些改进？<span class="badge">补充</span></p><p lang="en" class="en">Tell us about a research question you tackled in a competition. What did you improve?</p></div></li>
+</ul></details>
+<details data-title="团队协作与困难"><summary><span class="mark" style="--p:#ffebe5;--c:#a64933"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M2 20v-2q0-5 7-5t7 5v2M9 3a4 4 0 1 1 0 8 4 4 0 0 1 0-8M16 4q6 3 0 7m2 3q4 1 4 6"/></svg></span>团队协作与困难<span class="total">7 题</span><svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><ul>
+<li data-id="6"><span class="no">06</span><div><p class="cn">学校或项目中犯过什么错？如何反思？</p><p lang="en" class="en">Tell us about a mistake you made at school or in a project. What did you learn?</p></div></li>
+<li data-id="19"><span class="no">19</span><div><p class="cn">在技术团队中，你会如何解决非技术层面的困难？</p><p lang="en" class="en">How do you handle non-technical challenges in a technical team?</p></div></li>
+<li data-id="20"><span class="no">20</span><div><p class="cn">领导过什么项目？这段经历和 MTech 如何相互帮助？</p><p lang="en" class="en">Tell us about a team you led. How will this experience help you in AIS, and how could MTech help you lead better?</p></div></li>
+<li data-id="21"><span class="no">21</span><div><p class="cn">如何为截止日期固定的项目安排进度？请举例。</p><p lang="en" class="en">How do you plan a project with a fixed deadline? Give an example.</p></div></li>
+<li data-id="22"><span class="no">22</span><div><p class="cn">组员动力不足，项目可能失败，怎么办？</p><p lang="en" class="en">A teammate is unmotivated and the project is at risk. What would you do?</p></div></li>
+<li data-id="23"><span class="no">23</span><div><p class="cn">如何破冰并成为好的组长？</p><p lang="en" class="en">How would you break the ice and become an effective team leader?</p></div></li>
+<li data-id="24"><span class="no">24</span><div><p class="cn">有没有迟交过作业？怎样处理才公平？</p><p lang="en" class="en">Have you ever submitted an assignment late? What consequence would be fair?</p></div></li>
+</ul></details>
+<details data-title="编程与开发"><summary><span class="mark" style="--p:#e7edff;--c:#465a9a"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M7 6l-5 6 5 6m10-12 5 6-5 6m-3-15-4 18"/></svg></span>编程与开发<span class="total">9 题</span><svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><ul>
+<li data-id="5"><span class="no">05</span><div><p class="cn">用过 TensorFlow 和 PyTorch 吗？分别做到哪一步？</p><p lang="en" class="en">Have you used TensorFlow and PyTorch? What did you do with them?</p></div></li>
+<li data-id="7"><span class="no">07</span><div><p class="cn">数组和字典在用途和查找时间上有什么区别？</p><p lang="en" class="en">How do arrays and dictionaries differ in use and lookup time?</p></div></li>
+<li data-id="26"><span class="no">26</span><div><p class="cn">最熟悉什么语言？用 Python 做过什么？本地及云端环境呢？</p><p lang="en" class="en">Which language do you know best? Describe a Python project and your local or cloud development setup.</p></div></li>
+<li data-id="27"><span class="no">27</span><div><p class="cn">怎么开始学 Python？平台是什么？写过哪些程序？</p><p lang="en" class="en">How did you learn Python? Which platforms did you use, and what programs did you write?</p></div></li>
+<li data-id="28"><span class="no">28</span><div><p class="cn">学过 Python 吗？常用哪些库？各自做什么？</p><p lang="en" class="en">Have you studied Python? Which libraries have you used, and for what tasks?</p></div></li>
+<li data-id="29"><span class="no">29</span><div><p class="cn">给自己的编程能力打分，满分 10 分，不能选 7 分。</p><p lang="en" class="en">Rate your programming skills from one to ten. You cannot choose seven.</p></div></li>
+<li data-id="30"><span class="no">30</span><div><p class="cn">编程语言和自然语言的异同是什么？</p><p lang="en" class="en">How are programming languages and natural languages similar and different?</p></div></li>
+<li data-id="31"><span class="no">31</span><div><p class="cn">客户端与服务器架构如何工作？优缺点是什么？</p><p lang="en" class="en">What is client–server architecture? What are its strengths and weaknesses?</p></div></li>
+<li data-id="32"><span class="no">32</span><div><p class="cn">做过采集、爬虫、挖掘或标注吗？个人贡献是什么？</p><p lang="en" class="en">Have you collected, scraped, mined or labelled data? Tell us about the work you did.</p></div></li>
+</ul></details>
+<details data-title="AI 与机器学习"><summary><span class="mark" style="--p:#e4f3f4;--c:#17646c"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg></span>AI 与机器学习<span class="total">11 题</span><svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><ul>
+<li data-id="8"><span class="no">08</span><div><p class="cn">人工智能和智能系统有什么区别？</p><p lang="en" class="en">How would you distinguish artificial intelligence from an intelligent system?</p></div></li>
+<li data-id="33"><span class="no">33</span><div><p class="cn">学过哪些机器学习相关课程？用过哪些模型？</p><p lang="en" class="en">What machine learning courses have you taken, and which models have you used?</p></div></li>
+<li data-id="35"><span class="no">35</span><div><p class="cn">什么是 AI？生活里有什么例子？</p><p lang="en" class="en">What is artificial intelligence, and where do you encounter it in daily life?</p></div></li>
+<li data-id="36"><span class="no">36</span><div><p class="cn">AI、ML 和 DL 是什么关系？</p><p lang="en" class="en">What is AI? How does it differ from machine learning and deep learning?</p></div></li>
+<li data-id="37"><span class="no">37</span><div><p class="cn">监督学习与无监督学习如何区分？</p><p lang="en" class="en">What is the difference between supervised and unsupervised learning?</p></div></li>
+<li data-id="38"><span class="no">38</span><div><p class="cn">回归和分类的区别是什么？</p><p lang="en" class="en">What is the difference between regression and classification?</p></div></li>
+<li data-id="39"><span class="no">39</span><div><p class="cn">结构化和非结构化数据有什么区别？</p><p lang="en" class="en">How do structured and unstructured data differ?</p></div></li>
+<li data-id="40"><span class="no">40</span><div><p class="cn">你会如何评估一个系统是否具备智能？</p><p lang="en" class="en">How would you test whether a machine or system is intelligent?</p></div></li>
+<li data-id="41"><span class="no">41</span><div><p class="cn">不会学习的系统也能算智能吗？请举例。</p><p lang="en" class="en">Can a system be intelligent if it cannot learn? Give an example.</p></div></li>
+<li data-id="42"><span class="no">42</span><div><p class="cn">人脸识别系统是如何工作的？</p><p lang="en" class="en">How does a facial recognition system work?</p></div></li>
+<li data-id="56"><span class="no">56</span><div><p class="cn">如何看待 AI 推理的不确定性？系统应该怎样应对？</p><p lang="en" class="en">What do you think about uncertainty in AI reasoning? How should a system handle it?</p></div></li>
+</ul></details>
+<details data-title="AI 应用与利弊"><summary><span class="mark" style="--p:#f1eafa;--c:#704796"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M3 6q0-3 3-3h12q3 0 3 3v9q0 3-3 3h-8l-6 4v-4q-1 0-1-3zM8 8h8M8 13h4"/></svg></span>AI 应用与利弊<span class="total">7 题</span><svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><ul>
+<li data-id="9"><span class="no">09</span><div><p class="cn">你的领域如何用 AI？机会和挑战分别是什么？</p><p lang="en" class="en">How is AI used in your field? What opportunities and challenges does it bring?</p></div></li>
+<li data-id="43"><span class="no">43</span><div><p class="cn">你怎么跟进 AI 的最新进展？</p><p lang="en" class="en">How do you keep up with developments in AI?</p></div></li>
+<li data-id="44"><span class="no">44</span><div><p class="cn">未来的 AI 会是什么样子？会怎样影响工作和生活？</p><p lang="en" class="en">What will future AI look like, and how might it change work and daily life?</p></div></li>
+<li data-id="45"><span class="no">45</span><div><p class="cn">AI 出错谁负责？</p><p lang="en" class="en">Who should be responsible when an AI system makes a mistake?</p></div></li>
+<li data-id="46"><span class="no">46</span><div><p class="cn">数据科学和智能系统如何帮助医生解决问题？</p><p lang="en" class="en">How can data science and intelligent systems help doctors solve problems?</p></div></li>
+<li data-id="57"><span class="no">57</span><div><p class="cn">列出 AI 可以为我们做的三件事，并分别举例。</p><p lang="en" class="en">Name three things AI can do for us. Can you give an example of each?</p></div></li>
+<li data-id="59"><span class="no">59</span><div><p class="cn">AI 对学生是一把双刃剑吗？如何把握学术诚信的边界？<span class="badge">补充</span></p><p lang="en" class="en">Is AI a double-edged sword for students? How would you use it responsibly?</p></div></li>
+</ul></details>
+<details data-title="数据与商业"><summary><span class="mark" style="--p:#fff1d8;--c:#915414"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M4 3v17h17M9 15v-4m5 4V5m5 10V9"/></svg></span>数据与商业<span class="total">7 题</span><svg class="ico chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 7 7 7-7"/></svg></summary><ul>
+<li data-id="47"><span class="no">47</span><div><p class="cn">用过哪一两个统计模型？解决什么问题？</p><p lang="en" class="en">Describe one or two statistical models you&#x27;ve used and the problems they solved.</p></div></li>
+<li data-id="48"><span class="no">48</span><div><p class="cn">分享一次数据分析如何改变决策的经历。</p><p lang="en" class="en">Tell us about a time when your data analysis informed a decision.</p></div></li>
+<li data-id="49"><span class="no">49</span><div><p class="cn">Business Analysis 和 Business Analytics 有什么区别？</p><p lang="en" class="en">What is the difference between business analysis and business analytics?</p></div></li>
+<li data-id="50"><span class="no">50</span><div><p class="cn">概率论在数据科学里有什么用？</p><p lang="en" class="en">How is probability used in data science?</p></div></li>
+<li data-id="51"><span class="no">51</span><div><p class="cn">哪些商业问题不能单靠数据分析解决？</p><p lang="en" class="en">What kinds of business problems cannot be solved by data analysis alone?</p></div></li>
+<li data-id="52"><span class="no">52</span><div><p class="cn">数据分析师与 AI 设计师、开发者分别做什么？</p><p lang="en" class="en">How does a data analyst&#x27;s work differ from that of an AI designer or developer?</p></div></li>
+<li data-id="54"><span class="no">54</span><div><p class="cn">已知冰箱过去两周的温度，怎么判断今天是否正常？</p><p lang="en" class="en">Given two weeks of fridge temperature readings, how would you tell whether today&#x27;s temperature is normal?</p></div></li>
+</ul></details>
+</div><div id="empty" hidden><p>没有找到匹配的题目</p><button id="reset">查看全部问题</button></div>
+<div class="minor"><button id="extra" aria-pressed="false">补充截图 · 第 54–57 题</button><button id="more" aria-pressed="false">补充练习 · 4 题</button></div>
+<footer>56 道面经整理题 · 4 道补充练习<br>仅供面试练习，题目与实际面试可能不同。</footer>
+<button id="top" hidden>回到目录</button></main>
+<script>
+const one=s=>document.querySelector(s), many=s=>[...document.querySelectorAll(s)];
+const groups=many('details'),input=one('#find'),expand=one('#expand'),topBtn=one('#top');
+let subset='',saved=null;
+function refresh(){
+ const active=groups.filter(g=>!g.hidden);
+ expand.textContent=active.every(g=>g.open)?'全部收起':'全部展开';
+ expand.hidden=!active.length;
+ topBtn.hidden=window.scrollY<520;
+}
+function filter(){
+ const q=input.value.trim().toLowerCase(),tokens=q.split(/\s+/),filtered=Boolean(q||subset);
+ if(filtered&&!saved)saved=groups.map(g=>g.open);
+ let total=0;
+ groups.forEach((g,i)=>{
+ let n=0;
+ for(const item of g.querySelectorAll('li')){
+ const num=Number(item.dataset.id),body=(item.textContent+' '+g.dataset.title).toLowerCase();
+ const matches=(!subset||(subset==='extra'?num>=54&&num<=57:[53,58,59,60].includes(num)))&&tokens.every(t=>/^\d+$/.test(t)?Number(t)===num:body.includes(t));
+ item.hidden=!matches;if(matches)n++;
+ }
+ total+=n;g.hidden=!n;g.querySelector('.total').textContent=n+' 题';
+ if(filtered)g.open=n>0;else if(saved)g.open=saved[i];
+ });
+ if(!filtered)saved=null;
+ one('#count').textContent=filtered?'匹配 '+total+' 道题':'全部问题';
+ one('#empty').hidden=!!total;
+ for(const btn of many('.minor button'))btn.setAttribute('aria-pressed',String(subset===btn.id));
+ refresh()
+}
+function home(){window.scrollTo(0,0)}
+function reset(){input.value='';subset='';filter();home()}
+input.oninput=()=>{subset='';filter();one('.tools').scrollIntoView({block:'start'})};
+one('#reset').onclick=reset;
+groups.forEach(g=>g.ontoggle=refresh);
+expand.onclick=()=>{const shouldOpen=groups.some(g=>!g.hidden&&!g.open);groups.forEach(g=>{if(!g.hidden)g.open=shouldOpen});refresh()};
+for(const b of many('[data-lang]'))b.onclick=()=>{document.body.dataset.view=b.dataset.lang;many('[data-lang]').forEach(x=>x.setAttribute('aria-pressed',String(b===x)))};
+for(const b of many('.minor button'))b.onclick=()=>{input.value='';subset=subset===b.id?'':b.id;filter();home()};
+topBtn.onclick=()=>{reset();groups.forEach(g=>g.open=false);refresh()};
+window.addEventListener('scroll',()=>topBtn.hidden=window.scrollY<520,{passive:true});
+refresh()
+</script></body></html>
